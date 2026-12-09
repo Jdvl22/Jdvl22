@@ -13,6 +13,8 @@ automatizados e deploy em Docker.
 ### [Tinder de Pets](https://github.com/Jdvl22/App-Encontros-para-pets)
 
 App web para encontrar amigos para o seu pet, feito na disciplina de Desenvolvimento Web.
+**[Abrir o app](https://jdvl22.github.io/App-Encontros-para-pets/)**
+
 `JavaScript` `Express` `Firebase`
 
 ## Tecnologias
